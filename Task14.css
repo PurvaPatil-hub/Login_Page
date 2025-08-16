@@ -1,0 +1,55 @@
+
+h1{
+    text-align: center;
+    color:black;
+    font-family: Arial, sans-serif; 
+    text-shadow: #8080a7
+}
+body{
+    
+
+margin: 0%;
+font-family: Arial, sans-serif;
+background: linear-gradient(to bottom, #8a9fa2, #8080a7);
+background-image: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1350&q=80');
+
+
+align-items: center;
+}
+.btn{
+    background-image:url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1350&q=80'); 
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 15px 32px;
+    margin: 4px 2px;
+    border-radius: 12px;
+    text-align: center;
+    width: 400px;
+
+}
+form {
+        width: 450px;
+        height: 500px;
+        margin: auto;
+        padding: 20px;
+        border-radius: 8px;
+        background-color: rgba(196, 176, 176, 0.444);
+      }
+.signup {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social{
+
+    border-radius: 50%;
+   
+}
+
+.forgot {
+    float: right;
+    margin-right: 10px;
+    
+    
+}

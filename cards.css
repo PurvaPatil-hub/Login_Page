@@ -1,0 +1,29 @@
+
+.h1{
+    text-align: center;
+    color: black;
+
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.gallery{
+    
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 25px;
+  padding: 10px;
+
+
+}
+.gallery > div {
+  background-color: #f1f1f1;
+  border: 1px solid black;
+  padding: 20px;
+  font-size: 30px;
+  text-align: center;
+}
